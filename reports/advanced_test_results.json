@@ -1,0 +1,135 @@
+[
+  {
+    "type": "File Upload Endpoint",
+    "path": "/upload",
+    "url": "https://ada.aseanfoundation.org/upload",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/file",
+    "url": "https://ada.aseanfoundation.org/file",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/attachment",
+    "url": "https://ada.aseanfoundation.org/attachment",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/media",
+    "url": "https://ada.aseanfoundation.org/media",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/files",
+    "url": "https://ada.aseanfoundation.org/files",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/admin/upload",
+    "url": "https://ada.aseanfoundation.org/admin/upload",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/api/upload",
+    "url": "https://ada.aseanfoundation.org/api/upload",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "File Upload Endpoint",
+    "path": "/user/upload",
+    "url": "https://ada.aseanfoundation.org/user/upload",
+    "status_code": 200,
+    "severity": "Medium"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/admin",
+    "url": "https://ada.aseanfoundation.org/admin",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/administrator",
+    "url": "https://ada.aseanfoundation.org/administrator",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/manage",
+    "url": "https://ada.aseanfoundation.org/manage",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/management",
+    "url": "https://ada.aseanfoundation.org/management",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/console",
+    "url": "https://ada.aseanfoundation.org/console",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/cpanel",
+    "url": "https://ada.aseanfoundation.org/cpanel",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/webmin",
+    "url": "https://ada.aseanfoundation.org/webmin",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/phpmyadmin",
+    "url": "https://ada.aseanfoundation.org/phpmyadmin",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/admin.php",
+    "url": "https://ada.aseanfoundation.org/admin.php",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/admin.html",
+    "url": "https://ada.aseanfoundation.org/admin.html",
+    "status_code": 200,
+    "severity": "High"
+  },
+  {
+    "type": "Potential Admin Access",
+    "path": "/admin.asp",
+    "url": "https://ada.aseanfoundation.org/admin.asp",
+    "status_code": 200,
+    "severity": "High"
+  }
+]

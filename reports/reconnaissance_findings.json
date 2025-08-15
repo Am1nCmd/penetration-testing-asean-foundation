@@ -1,0 +1,147 @@
+{
+  "whois": {
+    "registrar": "CV. Rumahweb Indonesia",
+    "creation_date": "2001-01-30 08:28:14",
+    "expiration_date": "2027-01-30 08:28:14",
+    "name_servers": [
+      "ns1.aseanfoundation.org",
+      "ns2.aseanfoundation.org"
+    ]
+  },
+  "dns_a": [
+    "159.223.41.89"
+  ],
+  "subdomains": [],
+  "technology_stack": {
+    "server": "Apache",
+    "powered_by": "Not specified",
+    "framework": null,
+    "cms": null,
+    "javascript_frameworks": []
+  },
+  "directories": [
+    {
+      "path": "/admin",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/api",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/backup",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/config",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/database",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/db",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/files",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/images",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/includes",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/js",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/css",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/uploads",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/temp",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/tmp",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/logs",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/error",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/debug",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/test",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/robots.txt",
+      "status_code": 200,
+      "size": 24
+    },
+    {
+      "path": "/sitemap.xml",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/.env",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/.git",
+      "status_code": 200,
+      "size": 129340
+    },
+    {
+      "path": "/.htaccess",
+      "status_code": 200,
+      "size": 129340
+    }
+  ],
+  "security_headers": {
+    "X-Frame-Options": "Not set",
+    "X-Content-Type-Options": "Not set",
+    "X-XSS-Protection": "Not set",
+    "Strict-Transport-Security": "Not set",
+    "Content-Security-Policy": "Not set",
+    "Referrer-Policy": "Not set"
+  }
+}
